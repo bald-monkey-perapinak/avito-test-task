@@ -1,0 +1,14 @@
+numpy==2.4.4
+pandas==3.0.2
+scipy
+scikit-learn
+matplotlib
+seaborn
+lightgbm==4.7.0
+xgboost==3.4.1
+catboost==1.2.10
+shap==0.54.1
+nbformat
+ipython
+optuna
+torch
